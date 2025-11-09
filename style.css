@@ -1,7 +1,10 @@
-body {
-    background-color: red;
+* {
     margin: 0px;
     padding: 0px;
+}
+
+body {
+    background-color: red;
     height: 100vw;
     width: 100vw;
     display: flex;
@@ -11,9 +14,12 @@ body {
 
 #container {
     display: flex;
-    margin: 0px;
-    padding: 0px;
+    flex-wrap: wrap;
     width: 960px;
     height: 960px;
     background-color: white;
+}
+
+.pixle {
+    flex: auto;
 }
