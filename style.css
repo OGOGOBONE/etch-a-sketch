@@ -8,6 +8,7 @@ body {
     height: 100vw;
     width: 100vw;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
@@ -20,6 +21,21 @@ body {
     background-color: white;
 }
 
-.pixle {
+.lightPixle {
+    width: 1px;
+    height: 1px;
     flex: auto;
+}
+
+.darkPixle {
+    width: 1px;
+    height: 1px;
+    flex: auto;
+    background-color: black;
+}
+
+button {
+    margin: 10px;
+    padding: 20px;
+    font-size: 32px;
 }
